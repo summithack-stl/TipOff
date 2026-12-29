@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "window_end": "2026-12-28",
   "counts": {
-    "dumping": 1248,
+    "dumping": 1251,
     "graffiti": 366,
-    "pothole": 1472
+    "pothole": 1473
   },
   "top": {
     "dumping": [
@@ -32,9 +32,9 @@
       "graffiti-27579_-50123"
     ],
     "pothole": [
+      "pothole-27549_-50139",
       "pothole-27660_-50130",
       "pothole-27573_-50139",
-      "pothole-27549_-50139",
       "pothole-27570_-50136",
       "pothole-27565_-50150",
       "pothole-27589_-50143",
